@@ -1,0 +1,7 @@
+{
+  "name": "FlinTech",
+  "description": "Smart finance tracker that generates detailed reports and analytics from images of your bills and receipts using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
